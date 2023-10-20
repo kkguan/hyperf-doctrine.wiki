@@ -1,4 +1,5 @@
 除Doctrine原生提供的QueryBuilder外，我们也同步适配了**Hyperf框架**的查询构造器。
+
 与原有Hyperf框架的查询构造器不同，适配**Doctrine**的构造器将生成[DQL](https://www.doctrine-project.org/projects/doctrine-orm/en/current/reference/dql-doctrine-query-language.html)语句，而不是SQL。为了满足DQL的语法，相较原有构造器，其在调用上将存在细微变化，功能上也会有部分限制。
 
 ## 查询
@@ -25,7 +26,7 @@ $builder
 ```Sql
 SELECT user FROM App\Domain\Entity\User user WHERE user.userName = ?0
 ```
-<center>DQL</center>
+<p align="center">DQL</p>
 
 ```SQL
 SELECT u0_.id AS id_0, u0_.name AS name_1, u0_.gender AS gender_2, u0_.version AS version_3 FROM user u0_ WHERE u0_.name = ?
