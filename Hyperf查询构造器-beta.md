@@ -33,6 +33,7 @@ SELECT u0_.id AS id_0, u0_.name AS name_1, u0_.gender AS gender_2, u0_.version A
 ```
 <p align="center">SQL</p>
 
+
 **select参数的影响**
 
 上述查询语句将返回包含`User实体类`的集合
