@@ -31,7 +31,7 @@ SELECT user FROM App\Domain\Entity\User user WHERE user.userName = ?0
 ```SQL
 SELECT u0_.id AS id_0, u0_.name AS name_1, u0_.gender AS gender_2, u0_.version AS version_3 FROM user u0_ WHERE u0_.name = ?
 ```
-<center>SQL</center>
+<p align="center">SQL</p>
 
 **select参数的影响**
 
